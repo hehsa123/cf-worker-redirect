@@ -40,7 +40,7 @@
 		"chai": "^4.3.4",
 		"eslint": "^7.32.0",
 		"mocha": "^8.4.0",
-		"rimraf": "^3.0.2",
+		"rimraf": "^6.1.5",
 		"service-worker-mock": "^2.0.5",
 		"ts-loader": "^8.3.0",
 		"typescript": "^4.4.4",
